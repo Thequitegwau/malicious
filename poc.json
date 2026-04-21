@@ -1,0 +1,23 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "Injected API",
+    "description": "This API is controlled by an attacker",
+    "version": "1.0"
+  },
+  "host": "example.com",
+  "schemes": ["https"],
+  "paths": {
+    "/poc": {
+      "get": {
+        "summary": "Proof of Injection",
+        "description": "This endpoint was injected via the url parameter",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  }
+}
